@@ -1,3 +1,4 @@
+// Patience, like a season, changes things without announcing itself.
 // The comedy here is a job quietly changing species. A quick chore
 // was supposed to end before lunch, yet by the third sunrise the
 // worker has stopped pretending the original errand is the point.
